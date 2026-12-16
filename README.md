@@ -17,7 +17,12 @@
 
 ## 重要更新
 
-## 重要更新
+**2026-12-16**
+
+1. 更新适配 `舞萌DX 2027`
+2. 新增牌子 `丸`、`廻` 图片，更新 `牌子条件` 图片
+   - [cloudreve](https://cloud.yuzuchan.moe/f/XpTg/Resource%203.1.8%20UPDATE.7z)
+   - [openlist](https://share.yuzuchan.moe/d/downloads/Resource%203.1.8%20UPDATE.7z?sign=3hyc2qz5SRt4W8uRGeXL9BN3u6-bb8z3cr6fGc4RI0o=:0)
 
 **2026-11-02**
 
@@ -54,7 +59,6 @@
 
    ## 对于美术的声明，请勿将绘图设计署名进行删除
    - [Cloudreve私人云盘](https://cloud.yuzuchan.moe/f/34s7/Resource%20CN1.55.7z)
-   - [onedrive](https://yuzuai-my.sharepoint.com/:u:/g/personal/yuzu_yuzuchan_moe/IQBGKHie6MAaTZy3rME7Q-ruAVKgXDCKROqz5e25KtMeeVY?e=53eC6a)
    - [openlist](https://share.yuzuchan.moe/d/downloads/Resource%20CN1.55.7z?sign=4wMRn_9n6YZiEVV2vELKCEOj9zsgxScnmgtjsEL3C6g=:0)
 
 3. 配置可选项，请复制 `.env.example` 文件并修改为 `.env`，根据要求填写
