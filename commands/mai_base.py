@@ -251,7 +251,7 @@ async def _(bot: NoneBot, ev: CQEvent):
     args = ev.message.extract_plain_text().strip()
     code = extract_confirmation_code(args)
     if code is None or not pending_bindings.is_active(
-        ev.self_id, ev.user_id, ServiceName.LXNS
+        ev.self_id, ev.user_id, ServiceName.DIVINGFISH
     ):
         return
     result, succeeded = await complete_divingfish(user.qqid, code)
